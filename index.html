@@ -1,210 +1,215 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vivek Roy | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vivek Roy — Video Editor &amp; Fullstack Web Developer</title>
+<meta name="description" content="Vivek Roy — Video Editor, Fullstack Web Developer and Content Creator from Delhi, India. I edit scroll-stopping Reels &amp; Shorts and build websites with modern AI tools.">
+<link rel="icon" href="https://avatars.githubusercontent.com/u/311500934?v=4">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<!-- Navigation -->
-<header>
-    <nav class="navbar">
-        <h2 class="logo">MyPortfolio</h2>
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+<div class="orb orb-1" aria-hidden="true"></div>
+<div class="orb orb-2" aria-hidden="true"></div>
+<div class="orb orb-3" aria-hidden="true"></div>
 
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-
-        <div class="nav-buttons">
-            <button id="darkMode">
-                <i class="fa-solid fa-moon"></i>
-            </button>
-
-            <div class="menu-btn">
-                <i class="fa-solid fa-bars"></i>
-            </div>
-        </div>
-    </nav>
+<header class="nav glass">
+  <a class="logo" href="#home">Vivek<span>Roy</span></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#services">Services</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
 </header>
 
-<!-- Hero -->
-<section id="home" class="hero">
-
-    <div class="hero-text">
-        <h1>Hello, I'm <span>Vivek Roy</span></h1>
-
-        <h3>Frontend Web Developer</h3>
-
-        <p>
-            I create responsive and attractive websites
-            using HTML, CSS and JavaScript.
-        </p>
-
-        <a href="https://www.linkedin.com/in/vivek-roy-9875073b2/" target="_blank" rel="noopener" class="btn">
-            Connect on LinkedIn
-        </a>
+<main>
+  <!-- ============ HERO ============ -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-text hero-anim">
+        <p class="hero-badge">👋 Hello, I'm</p>
+        <h1 class="hero-name">Vivek <span class="grad">Roy</span></h1>
+        <p class="hero-role">I'm a <span id="typed" class="typed"></span><span class="cursor" aria-hidden="true">|</span></p>
+        <p class="hero-pitch">I edit scroll-stopping Reels &amp; Shorts and build websites with modern AI tools. 6 years of video editing experience, based in Delhi, India.</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#projects">View My Work</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/vivek-roy-9875073b2/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/roy7mm" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+          <a href="https://www.instagram.com/vivekroy.7/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+          <a href="https://www.youtube.com/@bestnews8071" target="_blank" rel="noopener" aria-label="YouTube">YouTube</a>
+          <a href="https://www.facebook.com/vickyroy7M" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap hero-anim">
+        <div class="photo-ring" aria-hidden="true"></div>
+        <div class="photo-card tilt">
+          <img src="https://avatars.githubusercontent.com/u/311500934?v=4" alt="Vivek Roy" width="460" height="460">
+          <div class="photo-shine" aria-hidden="true"></div>
+        </div>
+        <div class="float-chip chip-1">🎬 6 Years Editing</div>
+        <div class="float-chip chip-2">💻 Web Developer</div>
+        <div class="float-chip chip-3">📱 Reels &amp; Shorts</div>
+      </div>
     </div>
+    <a class="scroll-hint" href="#about" aria-label="Scroll down">⌄</a>
+  </section>
 
-    <div class="hero-image">
-        <img src="https://avatars.githubusercontent.com/u/311500934?v=4" alt="Vivek Roy">
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section">
+    <h2 class="section-title reveal">About <span class="grad">Me</span></h2>
+    <div class="about-card glass tilt reveal">
+      <p>I'm <strong>Vivek Roy</strong>, a video editor, fullstack web developer and content creator from <strong>Delhi, India</strong>.</p>
+      <p>For the last <strong>6 years</strong> I've been editing Reels, Shorts and typography videos that stop the scroll — and managing social media pages end to end, including Meta Ads. Alongside editing, I build websites and web apps with modern AI tools: HTML, CSS, JavaScript, React and Node/Express.</p>
+      <p>I'm also a <strong>BCA student</strong> currently learning <strong>AI/ML</strong> — always picking up the next tool that makes content and code better.</p>
+      <div class="about-tags">
+        <span>🎬 Video Editor</span>
+        <span>💻 Fullstack Developer</span>
+        <span>📱 Content Creator</span>
+        <span>📈 Social Media Manager</span>
+        <span>📍 Delhi, India</span>
+      </div>
     </div>
+  </section>
 
-</section>
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section">
+    <h2 class="section-title reveal">My <span class="grad">Skills</span></h2>
+    <div class="grid grid-skills">
+      <article class="card glass tilt reveal">
+        <div class="card-icon">🎬</div>
+        <h3>Video Editing</h3>
+        <p>Reels, Shorts and typography videos edited to hook viewers in the first seconds — 6 years of hands-on experience.</p>
+      </article>
+      <article class="card glass tilt reveal">
+        <div class="card-icon">📱</div>
+        <h3>Social Media</h3>
+        <p>Page management, content planning and Meta Ads for Instagram, Facebook and YouTube growth.</p>
+      </article>
+      <article class="card glass tilt reveal">
+        <div class="card-icon">🌐</div>
+        <h3>Web Development</h3>
+        <p>Websites built with modern AI tools — HTML, CSS, JavaScript, React and Node/Express.</p>
+      </article>
+      <article class="card glass tilt reveal">
+        <div class="card-icon">🤖</div>
+        <h3>AI / ML Learning</h3>
+        <p>BCA student learning Artificial Intelligence and Machine Learning, and applying AI tools in real projects.</p>
+      </article>
+    </div>
+    <div class="skill-pills reveal">
+      <span>Reels &amp; Shorts</span><span>Typography Videos</span><span>Meta Ads</span>
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+      <span>Node.js</span><span>Express</span><span>Git &amp; GitHub</span><span>AI Tools</span>
+    </div>
+  </section>
 
-<!-- About -->
-<section id="about" class="about">
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section">
+    <h2 class="section-title reveal">Featured <span class="grad">Projects</span></h2>
+    <div class="grid grid-projects">
+      <article class="card glass tilt reveal">
+        <div class="card-icon">🎥</div>
+        <h3>Video Editing Portfolio</h3>
+        <p>Sample Reels &amp; Shorts edits — typography, hooks and scroll-stopping cuts from 6 years of editing.</p>
+        <div class="card-links">
+          <a class="btn btn-small btn-primary" href="https://drive.google.com/drive/folders/11pmt0mBv3usXrarrUdtDAUoFPxrAMKvf" target="_blank" rel="noopener">Watch Samples</a>
+        </div>
+      </article>
+      <article class="card glass tilt reveal">
+        <div class="card-icon">🛒</div>
+        <h3>E-Commerce Catalog</h3>
+        <p>Product catalog with live search, category filters and a working cart. HTML, CSS and JavaScript.</p>
+        <div class="card-links">
+          <a class="btn btn-small btn-primary" href="https://roy7mm.github.io/ecommerce-catalog/" target="_blank" rel="noopener">Live Demo</a>
+          <a class="btn btn-small btn-ghost" href="https://github.com/roy7mm/ecommerce-catalog" target="_blank" rel="noopener">Code</a>
+        </div>
+      </article>
+      <article class="card glass tilt reveal">
+        <div class="card-icon">❤️</div>
+        <h3>HealthTrack App</h3>
+        <p>Health dashboard demo — vitals, medications, appointments and exercise tracking. No password needed for the demo.</p>
+        <div class="card-links">
+          <a class="btn btn-small btn-primary" href="https://roy7mm.github.io/healthtrack-app/" target="_blank" rel="noopener">Live Demo</a>
+          <a class="btn btn-small btn-ghost" href="https://github.com/roy7mm/healthtrack-app" target="_blank" rel="noopener">Code</a>
+        </div>
+      </article>
+      <article class="card glass tilt reveal">
+        <div class="card-icon">✅</div>
+        <h3>TaskFlow</h3>
+        <p>Task management web app — React frontend with a Node/Express + SQLite REST API behind it.</p>
+        <div class="card-links">
+          <a class="btn btn-small btn-primary" href="https://task-management-frontend-cyan-phi.vercel.app" target="_blank" rel="noopener">Live Demo</a>
+          <a class="btn btn-small btn-ghost" href="https://github.com/roy7mm/task-management-frontend" target="_blank" rel="noopener">Frontend</a>
+          <a class="btn btn-small btn-ghost" href="https://github.com/roy7mm/task-management-api" target="_blank" rel="noopener">API</a>
+        </div>
+      </article>
+      <article class="card glass tilt reveal">
+        <div class="card-icon">🧩</div>
+        <h3>Omni Capstone Suite</h3>
+        <p>Full-stack capstone project — React client and Express server with AI-powered features.</p>
+        <div class="card-links">
+          <a class="btn btn-small btn-ghost" href="https://github.com/roy7mm/omni-capstone-suite" target="_blank" rel="noopener">View Code</a>
+        </div>
+      </article>
+      <article class="card glass tilt reveal">
+        <div class="card-icon">✍️</div>
+        <h3>Vicky Roy Trending Blog</h3>
+        <p>My blog — trending topics in Hindi and English, published daily.</p>
+        <div class="card-links">
+          <a class="btn btn-small btn-primary" href="https://vickyroytrending.blogspot.com/" target="_blank" rel="noopener">Read Blog</a>
+        </div>
+      </article>
+    </div>
+  </section>
 
-<h2>About Me</h2>
+  <!-- ============ SERVICES ============ -->
+  <section id="services" class="section">
+    <h2 class="section-title reveal">What I <span class="grad">Do</span></h2>
+    <div class="grid grid-skills">
+      <article class="card glass tilt reveal">
+        <div class="card-icon">🎬</div>
+        <h3>Reels &amp; Shorts Editing</h3>
+        <p>Fast, hook-first edits with typography, captions and sound design — made to be watched till the end.</p>
+      </article>
+      <article class="card glass tilt reveal">
+        <div class="card-icon">📈</div>
+        <h3>Social Media Management</h3>
+        <p>Content, posting and Meta Ads handled end to end for Instagram, Facebook and YouTube pages.</p>
+      </article>
+      <article class="card glass tilt reveal">
+        <div class="card-icon">💻</div>
+        <h3>Website Development</h3>
+        <p>Modern, fast websites and web apps built with AI tools — portfolio, business and product sites.</p>
+      </article>
+    </div>
+  </section>
 
-<p>
-I am a passionate web developer who loves creating
-beautiful and responsive websites.
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section">
+    <h2 class="section-title reveal">Let's <span class="grad">Connect</span></h2>
+    <div class="contact-card glass tilt reveal">
+      <p class="contact-text">Looking for a video editor, social media manager or web developer? Let's talk — the fastest way to reach me is LinkedIn.</p>
+      <div class="contact-btns">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/vivek-roy-9875073b2/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/roy7mm" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/vivekroy.7/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn btn-ghost" href="https://www.facebook.com/vickyroy7M" target="_blank" rel="noopener">Facebook</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@bestnews8071" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+  </section>
+</main>
 
-I enjoy learning new technologies and building
-real-world projects.
-</p>
-
-</section>
-
-<!-- Skills -->
-
-<section id="skills" class="skills">
-
-<h2>Skills</h2>
-
-<div class="skill-box">
-
-<div class="card">
-<i class="fa-brands fa-html5"></i>
-<h3>HTML</h3>
-</div>
-
-<div class="card">
-<i class="fa-brands fa-css3-alt"></i>
-<h3>CSS</h3>
-</div>
-
-<div class="card">
-<i class="fa-brands fa-js"></i>
-<h3>JavaScript</h3>
-</div>
-
-<div class="card">
-<i class="fa-brands fa-bootstrap"></i>
-<h3>Bootstrap</h3>
-</div>
-
-<div class="card">
-<i class="fa-brands fa-github"></i>
-<h3>GitHub</h3>
-</div>
-
-</div>
-
-</section>
-
-<!-- Projects -->
-
-<section id="projects" class="projects">
-
-<h2>Projects</h2>
-
-<div class="project-container">
-
-<div class="project-card">
-<h3>E-Commerce Catalog</h3>
-<p>Product catalog with search, category filters and a working cart.</p>
-<p><a href="https://roy7mm.github.io/ecommerce-catalog/" target="_blank" rel="noopener">Live Demo</a> · <a href="https://github.com/roy7mm/ecommerce-catalog" target="_blank" rel="noopener">Code</a></p>
-</div>
-
-<div class="project-card">
-<h3>HealthTrack App</h3>
-<p>Patient health monitoring dashboard — vitals, medicines and appointments.</p>
-<p><a href="https://roy7mm.github.io/healthtrack-app/" target="_blank" rel="noopener">Live Demo</a> · <a href="https://github.com/roy7mm/healthtrack-app" target="_blank" rel="noopener">Code</a></p>
-</div>
-
-<div class="project-card">
-<h3>TaskFlow</h3>
-<p>Full-stack task management app with authentication (React + Node.js).</p>
-<p><a href="https://task-management-frontend-cyan-phi.vercel.app" target="_blank" rel="noopener">Live Demo</a> · <a href="https://github.com/roy7mm/task-management-api" target="_blank" rel="noopener">Code</a></p>
-</div>
-
-</div>
-
-</section>
-
-<!-- Contact -->
-
-<section id="contact" class="contact">
-
-<h2>Contact Me</h2>
-
-<form>
-
-<input type="text"
-placeholder="Your Name"
-required>
-
-<input type="email"
-placeholder="Your Email"
-required>
-
-<textarea
-placeholder="Your Message"
-rows="5"
-required>
-</textarea>
-
-<button type="submit">
-Send Message
-</button>
-
-</form>
-
-</section>
-
-<!-- Footer -->
-
-<footer>
-
-<div class="social">
-
-<a href="https://www.facebook.com/vickyroy7M" target="_blank" rel="noopener" aria-label="facebook">
-<i class="fab fa-facebook"></i>
-</a>
-
-<a href="https://www.instagram.com/vivekroy.7/" target="_blank" rel="noopener" aria-label="instagram">
-<i class="fab fa-instagram"></i>
-</a>
-
-<a href="https://www.linkedin.com/in/vivek-roy-9875073b2/" target="_blank" rel="noopener" aria-label="linkedin">
-<i class="fab fa-linkedin"></i>
-</a>
-
-<a href="https://github.com/roy7mm" target="_blank" rel="noopener" aria-label="github">
-<i class="fab fa-github"></i>
-</a>
-
-</div>
-
-<p>
-© 2026 Vivek Roy | All Rights Reserved
-</p>
-
+<footer class="footer">
+  <p>© <span id="year">2026</span> Vivek Roy · Delhi, India · Video Editor &amp; Fullstack Web Developer</p>
 </footer>
 
 <script src="script.js"></script>
-
 </body>
 </html>
